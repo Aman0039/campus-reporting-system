@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Complaints | Campus Issue Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbarContainer"></div>
+
+<section class="section">
+  <div class="container dash-layout">
+    <aside class="sidebar">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="report-issue.html">Report Issue</a>
+      <a href="my-complaints.html" class="active">My Complaints</a>
+      <a href="profile.html">Profile</a>
+    </aside>
+
+    <div>
+      <div class="page-head">
+        <h1>My Complaints</h1>
+        <a href="report-issue.html" class="btn btn-primary">+ Report New Issue</a>
+      </div>
+
+      <div class="filter-bar">
+        <div class="form-group">
+          <label for="filterStatus">Filter by Status</label>
+          <select id="filterStatus">
+            <option value="All">All</option>
+            <option value="Pending">Pending</option>
+            <option value="In Progress">In Progress</option>
+            <option value="Resolved">Resolved</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="complaintsList"><p class="spinner-text">Loading your complaints...</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">Smart Campus Issue Reporting &amp; Tracking System &mdash; Kurukshetra University</div>
+</footer>
+
+<script>window.CURRENT_PAGE = 'my-complaints';</script>
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/mycomplaints.js"></script>
+</body>
+</html>

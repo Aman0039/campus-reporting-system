@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manage Issues | Campus Issue Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbarContainer"></div>
+
+<section class="section">
+  <div class="container dash-layout">
+    <aside class="sidebar">
+      <a href="admin-dashboard.html">Dashboard</a>
+      <a href="admin-issues.html" class="active">Issues</a>
+      <a href="admin-users.html">Users</a>
+      <a href="admin-reports.html">Reports</a>
+    </aside>
+
+    <div>
+      <h1>Manage Issues</h1>
+
+      <div class="filter-bar">
+        <div class="form-group">
+          <label for="filterCategory">Category</label>
+          <select id="filterCategory">
+            <option value="All">All</option>
+            <option>Classroom</option>
+            <option>Laboratory</option>
+            <option>WiFi/Internet</option>
+            <option>Cleanliness</option>
+            <option>Electrical</option>
+            <option>Hostel</option>
+            <option>Library</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="filterStatus">Status</label>
+          <select id="filterStatus">
+            <option value="All">All</option>
+            <option>Pending</option>
+            <option>In Progress</option>
+            <option>Resolved</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="filterDate">Date</label>
+          <input type="date" id="filterDate">
+        </div>
+        <div class="form-group">
+          <label for="filterSearch">Search Title</label>
+          <input type="text" id="filterSearch" placeholder="Search...">
+        </div>
+        <div class="form-group">
+          <button class="btn btn-primary" onclick="loadIssues()">Apply Filters</button>
+        </div>
+      </div>
+
+      <div id="issuesList"><p class="spinner-text">Loading issues...</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Edit modal (simple inline panel) -->
+<div id="editModal" style="display:none; position:fixed; inset:0; background:rgba(34,37,43,0.5); align-items:center; justify-content:center; z-index:100;">
+  <div class="card" style="width:100%; max-width:480px; margin:20px;">
+    <h3>Update Issue</h3>
+    <div id="editAlert" class="alert"></div>
+    <input type="hidden" id="editIssueId">
+    <div class="form-group">
+      <label for="editStatus">Status</label>
+      <select id="editStatus">
+        <option>Pending</option>
+        <option>In Progress</option>
+        <option>Resolved</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="editPriority">Priority</label>
+      <select id="editPriority">
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="editResponse">Admin Response / Comments</label>
+      <textarea id="editResponse" placeholder="Add a note for the student..."></textarea>
+    </div>
+    <div class="flex gap-2">
+      <button class="btn btn-primary" onclick="saveIssueUpdate()">Save Changes</button>
+      <button class="btn btn-outline" onclick="closeEditModal()">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">Smart Campus Issue Reporting &amp; Tracking System &mdash; Kurukshetra University</div>
+</footer>
+
+<script>window.CURRENT_PAGE = 'admin-issues';</script>
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/admin-issues.js"></script>
+</body>
+</html>

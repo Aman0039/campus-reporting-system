@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | Campus Issue Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbarContainer"></div>
+
+<section class="section">
+  <div class="container dash-layout">
+    <aside class="sidebar">
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="report-issue.html">Report Issue</a>
+      <a href="my-complaints.html">My Complaints</a>
+      <a href="profile.html">Profile</a>
+    </aside>
+
+    <div>
+      <div class="page-head">
+        <div>
+          <h1 id="welcomeHeading">Welcome</h1>
+          <p style="color:var(--color-slate); margin-top:-8px;">Here's a quick look at your reported issues.</p>
+        </div>
+        <a href="report-issue.html" class="btn btn-primary">+ Report New Issue</a>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-num" id="statTotal">0</div>
+          <div class="stat-label">Total Reported</div>
+        </div>
+        <div class="stat-card pending">
+          <div class="stat-num" id="statPending">0</div>
+          <div class="stat-label">Pending</div>
+        </div>
+        <div class="stat-card progress">
+          <div class="stat-num" id="statProgress">0</div>
+          <div class="stat-label">In Progress</div>
+        </div>
+        <div class="stat-card resolved">
+          <div class="stat-num" id="statResolved">0</div>
+          <div class="stat-label">Resolved</div>
+        </div>
+      </div>
+
+      <h3 class="mt-4">Recent Complaints</h3>
+      <div id="recentList"><p class="spinner-text">Loading...</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">Smart Campus Issue Reporting &amp; Tracking System &mdash; Kurukshetra University</div>
+</footer>
+
+<script>window.CURRENT_PAGE = 'dashboard';</script>
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

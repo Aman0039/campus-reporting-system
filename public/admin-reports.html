@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reports &amp; Analytics | Campus Issue Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbarContainer"></div>
+
+<section class="section">
+  <div class="container dash-layout">
+    <aside class="sidebar">
+      <a href="admin-dashboard.html">Dashboard</a>
+      <a href="admin-issues.html">Issues</a>
+      <a href="admin-users.html">Users</a>
+      <a href="admin-reports.html" class="active">Reports</a>
+    </aside>
+
+    <div>
+      <div class="page-head">
+        <h1>Reports &amp; Analytics</h1>
+        <button class="btn btn-outline" onclick="window.print()">Print Summary</button>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-num" id="rTotal">0</div>
+          <div class="stat-label">Total Issues Logged</div>
+        </div>
+        <div class="stat-card resolved">
+          <div class="stat-num" id="rResolutionRate">0%</div>
+          <div class="stat-label">Resolution Rate</div>
+        </div>
+        <div class="stat-card pending">
+          <div class="stat-num" id="rOpen">0</div>
+          <div class="stat-label">Currently Open</div>
+        </div>
+      </div>
+
+      <div class="card mt-4">
+        <h3>Issues by Category</h3>
+        <div id="categoryBreakdown"><p class="spinner-text">Loading...</p></div>
+      </div>
+
+      <div class="card mt-4">
+        <h3>Issues by Status</h3>
+        <div id="statusBreakdown"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">Smart Campus Issue Reporting &amp; Tracking System &mdash; Kurukshetra University</div>
+</footer>
+
+<script>window.CURRENT_PAGE = 'admin-reports';</script>
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/admin-reports.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register | Campus Issue Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbarContainer"></div>
+
+<div class="auth-wrap">
+  <div class="card form-card" style="width:100%;">
+    <h2 class="text-center">Create Your Account</h2>
+    <p class="text-center" style="color:var(--color-slate); margin-top:-8px;">For students and faculty of Kurukshetra University</p>
+
+    <div id="registerAlert" class="alert"></div>
+
+    <form id="registerForm">
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required placeholder="Your full name">
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required placeholder="you@kuk.ac.in">
+      </div>
+      <div class="form-group">
+        <label for="role">I am a</label>
+        <select id="role" required>
+          <option value="student">Student</option>
+          <option value="faculty">Faculty</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="department">Department</label>
+        <input type="text" id="department" placeholder="e.g. Computer Science">
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" required minlength="6" placeholder="At least 6 characters">
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;" id="registerBtn">Register</button>
+    </form>
+
+    <p class="form-footer-link">Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+</div>
+
+<script>window.CURRENT_PAGE = 'register';</script>
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Report an Issue | Campus Issue Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbarContainer"></div>
+
+<section class="section">
+  <div class="container dash-layout">
+    <aside class="sidebar">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="report-issue.html" class="active">Report Issue</a>
+      <a href="my-complaints.html">My Complaints</a>
+      <a href="profile.html">Profile</a>
+    </aside>
+
+    <div>
+      <h1>Report a Campus Issue</h1>
+      <p style="color:var(--color-slate); margin-top:-8px;">Fill in the details below. Be as specific as possible about the location.</p>
+
+      <div class="card form-wide">
+        <div id="reportAlert" class="alert"></div>
+
+        <form id="reportForm">
+          <div class="form-group">
+            <label for="title">Issue Title</label>
+            <input type="text" id="title" required placeholder="e.g. Projector not working in Room 204">
+          </div>
+
+          <div class="form-group">
+            <label for="category">Category</label>
+            <select id="category" required>
+              <option value="">Select a category</option>
+              <option>Classroom</option>
+              <option>Laboratory</option>
+              <option>WiFi/Internet</option>
+              <option>Cleanliness</option>
+              <option>Electrical</option>
+              <option>Hostel</option>
+              <option>Library</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="location">Location</label>
+            <input type="text" id="location" required placeholder="e.g. Block A, Room 204, 2nd Floor">
+          </div>
+
+          <div class="form-group">
+            <label for="description">Detailed Description</label>
+            <textarea id="description" required placeholder="Describe the issue clearly..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="reportBtn">Submit Issue</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">Smart Campus Issue Reporting &amp; Tracking System &mdash; Kurukshetra University</div>
+</footer>
+
+<script>window.CURRENT_PAGE = 'report-issue';</script>
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/report.js"></script>
+</body>
+</html>

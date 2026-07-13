@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About the Project | Campus Issue Tracker</title>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="navbarContainer"></div>
+
+<section class="section">
+  <div class="container" style="max-width:760px;">
+    <h1>About This Project</h1>
+    <p style="color:var(--color-slate);">Smart Campus Issue Reporting &amp; Tracking System &mdash; an MCA 3rd Semester academic project, Kurukshetra University.</p>
+
+    <h3 class="mt-4">Problem Statement</h3>
+    <p>On a university campus, students and staff regularly encounter problems with classrooms, laboratories,
+      internet connectivity, cleanliness, electrical fittings, hostels, libraries, and general infrastructure.
+      Without a centralized system, these issues are typically reported informally and are difficult to track
+      through to resolution.</p>
+
+    <h3 class="mt-4">Objective</h3>
+    <p>This project provides a single digital platform where students and faculty can report campus issues,
+      campus authorities can manage and prioritize them, and everyone involved can transparently track progress
+      from submission to resolution.</p>
+
+    <h3 class="mt-4">Technology Stack</h3>
+    <ul>
+      <li><strong>Frontend:</strong> HTML5, CSS3, Vanilla JavaScript</li>
+      <li><strong>Backend:</strong> Node.js with Express.js</li>
+      <li><strong>Database:</strong> MongoDB (via Mongoose)</li>
+      <li><strong>Authentication:</strong> JWT (JSON Web Tokens) with hashed passwords</li>
+    </ul>
+
+    <h3 class="mt-4">Core Modules</h3>
+    <ul>
+      <li>User Module &mdash; registration, login, profile, issue submission and tracking</li>
+      <li>Admin Module &mdash; issue management, prioritization, user management, statistics</li>
+      <li>Dashboard &mdash; real-time counts of total, pending, in-progress and resolved issues</li>
+    </ul>
+
+    <h3 class="mt-4">Scope &amp; Limitations</h3>
+    <p>This is an academic prototype scoped for a single-semester submission. It demonstrates the complete
+      workflow of complaint management but does not include SMS/email notifications, multi-campus support,
+      or a mobile app &mdash; these are noted as possible future enhancements.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    Smart Campus Issue Reporting &amp; Tracking System &mdash; MCA 3rd Semester Academic Project &mdash; Kurukshetra University
+  </div>
+</footer>
+
+<script>window.CURRENT_PAGE = 'about';</script>
+<script src="js/config.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/nav.js"></script>
+</body>
+</html>
