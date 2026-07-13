@@ -33,6 +33,19 @@ app.get('/', (req, res) => {
   res.sendFile(path.join(__dirname, '..', 'public', 'index.html'));
 });
 
+
+
+// Serve Frontend
+// =======================
+const publicPath = path.join(__dirname, "..", "public");
+
+app.use(express.static(publicPath));
+
+// Home page
+app.get("/", (req, res) => {
+    res.sendFile(path.join(publicPath, "index.html"));
+});
+
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);
