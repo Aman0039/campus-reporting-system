@@ -1,5 +1,6 @@
 // Handles the connection to MongoDB using Mongoose
 const mongoose = require('mongoose');
+mongoose.set("sanitizeFilter", true);
 
 const connectDB = async () => {
   try {

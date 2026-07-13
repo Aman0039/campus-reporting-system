@@ -3,6 +3,9 @@ require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 const path = require('path');
+const mongoSanitize = require("express-mongo-sanitize");
+const helmet = require("helmet");
+
 const connectDB = require('./config/db');
 
 const authRoutes = require('./routes/authRoutes');
@@ -16,8 +19,13 @@ connectDB();
 
 // Middleware
 app.use(cors());
-app.use(express.json());
+app.use(express.json({ limit: "10kb" }));
 app.use(express.urlencoded({ extended: true }));
+app.use(helmet());
+
+
+// Prevent NoSQL Injection
+app.use(mongoSanitize());
 
 // API routes
 app.use('/api/auth', authRoutes);
